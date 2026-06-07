@@ -8,7 +8,7 @@ from typing import List, Tuple
 @dataclass
 class USR_W610_Config:
     """USR-W610 컨버터 접속 설정"""
-    host: str = '192.168.0.7'       # USR-W610 IP 주소
+    host: str = '10.10.100.254'     # USR-W610 IP 주소 (매뉴얼 기본값: AP모드시 10.10.100.254, STA모드시 DHCP 할당주소)
     port: int = 5000                 # TCP 포트
     timeout: float = 2.0             # 소켓 타임아웃 (초)
 
