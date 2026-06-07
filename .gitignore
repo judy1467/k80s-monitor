@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# PDF 매뉴얼 이미지 (너무 큼)
+k80s_pinout_page170.png
+k80s_pinout_zoom*.png
+k80s_pinout_cropped.png
